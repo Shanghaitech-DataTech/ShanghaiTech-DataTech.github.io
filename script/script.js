@@ -428,7 +428,7 @@ const translations = {
 let currentLang = 'en';
 
 // Fixed exchange rate used to merge USD and RMB prizes into one total.
-const USD_CNY_RATE = 7.2;
+const USD_CNY_RATE = 7;
 
 // Totals come from AWARDS (script/awards-data.js): [id, category, prize, "USD"|"CNY"].
 // English shows USD, Chinese shows RMB; the other currency is converted with USD_CNY_RATE.
