@@ -34,4 +34,8 @@ const AWARDS = [
     [30, "industry", 1000, "CNY"],
     [31, "kaggle", 6500, "USD"],
     [32, "kaggle", 5000, "USD"],
+    [33, "industry", 4000, "CNY"],
+    [34, "industry", 6000, "CNY"],
+    [35, "industry", 4000, "CNY"],
+    [36, "kaggle", 60000, "USD"],
 ];
