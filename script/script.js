@@ -227,6 +227,18 @@ const translations = {
         act7_date: "2025.12",
         act7_title: "Virtual Cell Machine Learning Challenge Launch Event",
         act7_description: "We invited Jean Herelle, CEO of CrunchDAO platform, to host a seminar introducing the latest competition co-organized by CrunchDAO platform, MIT & Harvard Broad Institute.",
+        act8_date: "2026.10",
+        act8_title: "1st ShanghaiTech Quantitative Finance Challenge",
+        act8_description: "Stage 1 of our 2026 recruitment competition, co-hosted with Shanghai TopK AI Quant Lab. Participants built cross-sectional stock selection models for CSI 300 index enhancement; over 150 students took part.",
+        act9_date: "2026.10",
+        act9_title: "BigQuant Quant on Campus Forum",
+        act9_description: "We co-hosted a forum with BigQuant on quant industry trends, career paths and AI-driven quant research, with speakers from BigQuant, GenWealth Capital and the School of Information Science and Technology.",
+        act10_date: "2026.11",
+        act10_title: "Duanyanlu: Recruitment Competition Stage 2",
+        act10_description: "Stage 2 of our 2026 recruitment competition, a tabular regression task on Kaggle: learn a Qimen Dunjia diviner's method from a year of casebooks and fill in the missing scores.",
+        act11_date: "2026.11",
+        act11_title: "Welcome Party",
+        act11_description: "We held a welcome party for the new members of DataTech.",
         click_for_details: "Click for Details"
     },
     zh: {
@@ -421,6 +433,18 @@ const translations = {
         act7_date: "2025.12",
         act7_title: "虚拟细胞机器学习挑战赛启动会",
         act7_description: "我们邀请了 CrunchDAO 平台的 CEO, Jean Herelle，举办了一场研讨会，介绍了 CrunchDAO平台与 MIT & Harvard Broad Institute 共同举办的最新比赛。",
+        act8_date: "2026.10",
+        act8_title: "上海科技大学第一届量化金融挑战赛",
+        act8_description: "2026 招新赛第一赛段，与上海 TopK AI 量化实验室联合主办。赛题为沪深300指数增强与截面选股，150 余名同学参赛。",
+        act9_date: "2026.10",
+        act9_title: "BigQuant 量化进校园 · 量化引力场主题论坛",
+        act9_description: "我们与 BigQuant 联合举办主题论坛，BigQuant、华钧广汇的嘉宾与信息学院赵子平老师分享了量化行业趋势、职业路径与 AI 量化实践。",
+        act10_date: "2026.11",
+        act10_title: "断验录：招新赛第二赛段",
+        act10_description: "2026 招新赛第二赛段，在 Kaggle 上举办的表格回归赛：从奇门先生一年的卷宗里读出断事的章法，补全下卷每一局的断数。",
+        act11_date: "2026.11",
+        act11_title: "迎新会",
+        act11_description: "我们为 DataTech 的新成员举办了迎新会。",
         click_for_details: "点击获取详细信息"
     }
 };
